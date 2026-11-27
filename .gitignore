@@ -1,0 +1,8 @@
+﻿# Arduino build output
+build/
+*.hex
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
